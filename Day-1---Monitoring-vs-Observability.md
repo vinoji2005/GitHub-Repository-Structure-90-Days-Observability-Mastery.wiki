@@ -468,3 +468,7 @@ Add charts:</p>
 <p data-start="7337" data-end="7379">“Can metrics alone tell you root cause?”</p>
 </li>
 </ol>
+
+📢 Next → Day 2
+
+👉 [[Day 2 - Logs, Metrics, Traces (Deep Dive)]] https://github.com/vinoji2005/GitHub-Repository-Structure-90-Days-Observability-Mastery/wiki/Day-2---Logs%2C-Metrics%2C-Traces
