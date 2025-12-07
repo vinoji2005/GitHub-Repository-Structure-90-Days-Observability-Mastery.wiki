@@ -29,7 +29,7 @@ Use the navigation below to explore all modules.
 - [[Day 10 - Hands-on: Azure Monitor + Grafana Basics]]
 
 ### **Module 2: Infrastructure Monitoring (Day 11–20)**
-- [[Day 11 - Server Monitoring Basics]]
+- [[Day 11 - Metrics Deep Dive — Counters, Gauges, Histograms, Summaries, Cardinality, Aggregations, Labels]]
 - [[Day 12 - Linux Monitoring Deep Dive]]
 - [[Day 13 - Windows Monitoring Deep Dive]]
 - [[Day 14 - Container Monitoring]]
